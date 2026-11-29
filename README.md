@@ -7,7 +7,7 @@ Nothing needs to be installed at the radio's location.
 ```
   Radio network                    L3 VPN                    Local network
  ┌──────────────────┐        (unicast only)        ┌──────────────────────────────┐
- │  FLEX-6xxx       │◄────── TCP 4992 (1x) ─────── │  flex_discovery.py / .exe    │
+ │  FLEX-8/6xxx     │◄────── TCP 4992 (1x) ─────── │  flex_discovery.py / .exe    │
  │  192.168.0.118   │                              │          │ UDP broadcast 4992│
  │                  │◄═════ SmartSDR traffic ═════►│          ▼                   │
  └──────────────────┘                              │  SmartSDR  → radio appears   │
@@ -305,15 +305,12 @@ connects and disconnects.
 
 ## Credits
 
-- Inspired by [cdub89/FlexRadio-Discovery-Proxy](https://github.com/cdub89/FlexRadio-Discovery-Proxy),
-  which relays the real discovery packets from a server at the radio site.
-  This project needs no machine at the radio site.
 - [FlexRadio SmartSDR API documentation – Discovery Protocol](https://github.com/flexradio/smartsdr-api-docs/wiki/Discovery-Protocol)
 
 ## Disclaimer
 
 This is an independent community tool. It is not affiliated with, endorsed by
-or supported by FlexRadio Systems. FlexRadio, SmartSDR and FLEX-6000 are
+or supported by FlexRadio Systems. FlexRadio, SmartSDR and FLEX-8/6000 are
 trademarks of FlexRadio Systems. Use at your own risk.
 
 ## License

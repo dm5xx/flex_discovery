@@ -6,6 +6,7 @@ flex_discovery.py  -  FlexRadio discovery over a layer-3 VPN
 Broadcasts FlexRadio discovery packets (VITA-49, UDP 4992) on the local
 network so SmartSDR can find a radio that is only reachable through a
 routed (layer-3) VPN, where the radio's own broadcasts never arrive.
+Works with FLEX-6000 and FLEX-8000 series radios.
 
 How it works ("Fetch once" mode, default):
   * Connects ONCE to the radio's TCP API (port 4992), reads model, serial
